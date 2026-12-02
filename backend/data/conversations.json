@@ -1,0 +1,103 @@
+{
+  "sessions": {
+    "chat-e4169093d8": {
+      "session_id": "chat-e4169093d8",
+      "title": "What is a neural network?",
+      "created_at": "2026-12-02T17:50:37.831437+00:00",
+      "updated_at": "2026-12-02T17:50:38.111490+00:00",
+      "language": "en",
+      "context": {
+        "last_faq_id": "dl-02",
+        "last_topic": "Deep Learning",
+        "last_question": "What is a neural network?",
+        "turn_count": 1
+      },
+      "messages": [
+        {
+          "id": "msg-219b94705d",
+          "role": "user",
+          "content": "What is a neural network?",
+          "timestamp": "2026-12-02T17:50:37.865488+00:00",
+          "meta": {
+            "language": "en",
+            "sentiment": "neutral",
+            "intent": "ask_doubt"
+          }
+        },
+        {
+          "id": "msg-78251bcde4",
+          "role": "assistant",
+          "content": "An Artificial Neural Network (ANN) consists of interconnected layers of nodes (neurons): an **input layer**, one or more **hidden layers**, and an **output layer**. Each connection has a learnable **weight**, each neuron adds a **bias** to the weighted sum (`z = W·x + b`), and an **activation function** introduces non-linearity so the network can approximate complex functions.",
+          "timestamp": "2026-12-02T17:50:38.111490+00:00",
+          "meta": {
+            "topic": "Deep Learning",
+            "confidence": 0.96,
+            "intent": "ask_doubt",
+            "sentiment": "neutral",
+            "sentiment_score": 0.0,
+            "language": "en",
+            "matched_question": "What is a neural network?",
+            "example": "output = activation(w1*x1 + w2*x2 + b)",
+            "is_fallback": false,
+            "is_followup": false,
+            "suggestions": [
+              "What is Deep Learning?",
+              "What are activation functions like ReLU, Sigmoid, Tanh, and Softmax?",
+              "How does backpropagation work?"
+            ],
+            "nlp_debug": {
+              "tokens": [
+                "what",
+                "is",
+                "a",
+                "neural",
+                "network"
+              ],
+              "filtered_tokens": [
+                "neural",
+                "network"
+              ],
+              "lemmatized_tokens": [
+                "neural",
+                "network"
+              ],
+              "cosine_score": 0.3454,
+              "matched_keywords": [
+                "neural network"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "chat-78ea62b5bc": {
+      "session_id": "chat-78ea62b5bc",
+      "title": "New Doubt Session",
+      "created_at": "2026-12-02T17:50:58.950330+00:00",
+      "updated_at": "2026-12-02T17:50:58.950330+00:00",
+      "language": "en",
+      "context": {
+        "last_faq_id": null,
+        "last_topic": null,
+        "last_question": null,
+        "turn_count": 0
+      },
+      "messages": []
+    },
+    "chat-e794513f33": {
+      "session_id": "chat-e794513f33",
+      "title": "New Doubt Session",
+      "created_at": "2026-12-02T17:52:10.581319+00:00",
+      "updated_at": "2026-12-02T17:52:10.581319+00:00",
+      "language": "en",
+      "context": {
+        "last_faq_id": null,
+        "last_topic": null,
+        "last_question": null,
+        "turn_count": 0
+      },
+      "messages": []
+    }
+  },
+  "updated_at": "2026-12-02T17:52:10.581319+00:00"
+}

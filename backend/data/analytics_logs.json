@@ -1,0 +1,79 @@
+{
+  "logs": [
+    {
+      "id": "log-54d73d6ffd",
+      "timestamp": "2026-12-02T17:50:24.393770+00:00",
+      "session_id": "chat-69e09b8e8b",
+      "user_query": "What is Python?",
+      "language": "en",
+      "intent": "ask_doubt",
+      "sentiment": "neutral",
+      "matched_topic": "Python Programming",
+      "matched_faq_id": "py-01",
+      "confidence": 0.96,
+      "answered": true,
+      "is_followup": false,
+      "response_time_ms": 276.38
+    },
+    {
+      "id": "log-b64ceb960b",
+      "timestamp": "2026-12-02T17:50:38.113071+00:00",
+      "session_id": "chat-e4169093d8",
+      "user_query": "What is a neural network?",
+      "language": "en",
+      "intent": "ask_doubt",
+      "sentiment": "neutral",
+      "matched_topic": "Deep Learning",
+      "matched_faq_id": "dl-02",
+      "confidence": 0.96,
+      "answered": true,
+      "is_followup": false,
+      "response_time_ms": 282.3
+    },
+    {
+      "id": "log-b6482a5baa",
+      "timestamp": "2026-12-02T17:51:40.721643+00:00",
+      "session_id": "chat-6c58164c67",
+      "user_query": "What is Artificial Intelligence (AI)?",
+      "language": "en",
+      "intent": "ask_doubt",
+      "sentiment": "positive",
+      "matched_topic": "Artificial Intelligence",
+      "matched_faq_id": "ai-01",
+      "confidence": 0.96,
+      "answered": true,
+      "is_followup": false,
+      "response_time_ms": 310.72
+    },
+    {
+      "id": "log-6fa3b4048e",
+      "timestamp": "2026-12-02T17:51:43.918408+00:00",
+      "session_id": "chat-6c58164c67",
+      "user_query": "Give me an example",
+      "language": "en",
+      "intent": "followup_example",
+      "sentiment": "neutral",
+      "matched_topic": "Artificial Intelligence",
+      "matched_faq_id": "ai-01",
+      "confidence": 0.95,
+      "answered": true,
+      "is_followup": true,
+      "response_time_ms": 18.61
+    },
+    {
+      "id": "log-ac6097fbba",
+      "timestamp": "2026-12-02T17:51:48.253017+00:00",
+      "session_id": "chat-6c58164c67",
+      "user_query": "What are AI Search Algorithms like BFS, DFS, and A*?",
+      "language": "en",
+      "intent": "ask_doubt",
+      "sentiment": "positive",
+      "matched_topic": "Artificial Intelligence",
+      "matched_faq_id": "ai-04",
+      "confidence": 0.96,
+      "answered": true,
+      "is_followup": false,
+      "response_time_ms": 301.89
+    }
+  ]
+}

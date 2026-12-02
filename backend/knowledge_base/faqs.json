@@ -1,0 +1,1194 @@
+{
+  "metadata": {
+    "title": "AI Doubt Clarification Assistant Knowledge Base",
+    "version": "1.0.0",
+    "task_id": "AI-LT-006",
+    "topics": [
+      "Python Programming",
+      "Machine Learning",
+      "Deep Learning",
+      "Data Science",
+      "Natural Language Processing",
+      "Artificial Intelligence",
+      "Internship & Career"
+    ]
+  },
+  "faqs": [
+    {
+      "id": "py-01",
+      "topic": "Python Programming",
+      "question": "What is Python?",
+      "alternate_questions": [
+        "Explain Python programming language",
+        "Why is Python popular for AI and Data Science?",
+        "Define Python"
+      ],
+      "answer": "Python is a high-level, interpreted, general-purpose programming language created by Guido van Rossum in 1991. It emphasizes code readability through clean syntax and indentation, supports multiple paradigms (procedural, object-oriented, and functional), and powers AI, Data Science, web backends, and automation thanks to its rich ecosystem such as NumPy, Pandas, Scikit-learn, and Flask.",
+      "simple_answer": "Think of Python as a beginner-friendly programming language that reads almost like plain English, yet is powerful enough to build AI models, websites, and data pipelines.",
+      "keywords": ["python", "programming language", "interpreted", "high-level", "guido", "syntax", "readability"],
+      "example": "name = 'Dharshan'\nprint(f'Hello, {name}! Welcome to Python.')"
+    },
+    {
+      "id": "py-02",
+      "topic": "Python Programming",
+      "question": "Explain Python data types.",
+      "alternate_questions": [
+        "What are the built-in data types in Python?",
+        "Tell me about int float str list tuple dict set in Python",
+        "Types of data in Python"
+      ],
+      "answer": "Python provides built-in data types categorized into: Numeric (`int`, `float`, `complex`), Sequence (`str`, `list`, `tuple`, `range`), Mapping (`dict`), Set (`set`, `frozenset`), Boolean (`bool`), and Binary (`bytes`, `bytearray`), plus `NoneType` (`None`). Python is dynamically typed, meaning the interpreter infers a variable's type at runtime.",
+      "simple_answer": "Data types tell Python what kind of value a variable holds: numbers (`int`, `float`), text (`str`), true/false (`bool`), ordered collections (`list`, `tuple`), unique items (`set`), and key-value pairs (`dict`).",
+      "keywords": ["data types", "int", "float", "str", "list", "tuple", "dict", "set", "bool", "dynamic typing"],
+      "example": "age = 21              # int\nscore = 94.5          # float\nname = 'Alcott'       # str\nskills = ['Python', 'ML']  # list\nprofile = {'id': 'AI-LT-006'}  # dict"
+    },
+    {
+      "id": "py-03",
+      "topic": "Python Programming",
+      "question": "What is the difference between a list and a tuple in Python?",
+      "alternate_questions": [
+        "List vs tuple in Python",
+        "When should I use tuple instead of list?",
+        "Mutable vs immutable sequences in Python"
+      ],
+      "answer": "A `list` is mutable (you can append, remove, or modify elements after creation) and uses square brackets `[]`. A `tuple` is immutable (cannot be modified after creation), uses parentheses `()`, consumes slightly less memory, is faster to iterate, and can serve as a dictionary key if all its elements are hashable.",
+      "simple_answer": "Use a list `[]` when your collection needs to change, and use a tuple `()` when the values should stay fixed like coordinates or configuration constants.",
+      "keywords": ["list", "tuple", "mutable", "immutable", "difference", "square brackets", "parentheses"],
+      "example": "nums = [1, 2, 3]\nnums.append(4)        # Works (mutable)\ncoords = (13.08, 80.27)  # Fixed (immutable)"
+    },
+    {
+      "id": "py-04",
+      "topic": "Python Programming",
+      "question": "How do Python dictionaries and sets work?",
+      "alternate_questions": [
+        "Explain dict and set in Python",
+        "What is a dictionary key-value pair?",
+        "Why are dictionaries fast in Python?"
+      ],
+      "answer": "A Python `dict` stores unordered/insertion-ordered key-value pairs using an underlying hash table, giving average O(1) lookup time by unique hashable keys. A `set` is also hash-based, storing only unique elements and supporting mathematical set operations like union (`|`), intersection (`&`), and difference (`-`).",
+      "simple_answer": "A dictionary works like a real phonebook mapping unique keys to values in instant O(1) time, while a set automatically removes duplicates from a collection.",
+      "keywords": ["dictionary", "dict", "set", "key value", "hash table", "unique", "o(1)"],
+      "example": "student = {'code': 'DAS015035', 'role': 'AI Intern'}\ntags = {'python', 'nlp', 'python'}  # {'python', 'nlp'}"
+    },
+    {
+      "id": "py-05",
+      "topic": "Python Programming",
+      "question": "What are functions, *args, and **kwargs in Python?",
+      "alternate_questions": [
+        "Explain *args and **kwargs",
+        "How do functions work in Python?",
+        "Variable length arguments in Python"
+      ],
+      "answer": "Functions in Python are reusable blocks defined with `def`. `*args` lets a function accept any number of positional arguments packed into a tuple, while `**kwargs` lets it accept any number of keyword arguments packed into a dictionary. This is especially useful for wrapper functions, decorators, and flexible APIs.",
+      "simple_answer": "Functions let you reuse code; `*args` collects extra positional inputs as a tuple, and `**kwargs` collects extra named inputs like `topic='NLP'` as a dictionary.",
+      "keywords": ["function", "def", "args", "kwargs", "parameters", "return", "arguments"],
+      "example": "def log_query(user, *tags, **meta):\n    return {'user': user, 'tags': tags, 'meta': meta}\n\nlog_query('Dharshan', 'nlp', 'ml', confidence=0.92)"
+    },
+    {
+      "id": "py-06",
+      "topic": "Python Programming",
+      "question": "What is Object-Oriented Programming (OOP) in Python?",
+      "alternate_questions": [
+        "Explain classes and objects in Python",
+        "What are inheritance and encapsulation in Python?",
+        "How does self and __init__ work?"
+      ],
+      "answer": "Object-Oriented Programming (OOP) structures code around classes (blueprints) and objects (instances). Python supports the four pillars: Encapsulation (bundling data and methods), Abstraction (hiding complexity), Inheritance (child classes reusing/extending parent classes), and Polymorphism (shared interface across different types). `__init__` initializes new instances, and `self` refers to the current object.",
+      "simple_answer": "A class is like a blueprint (e.g., `Chatbot`), and objects are actual instances built from it, each holding its own state and methods.",
+      "keywords": ["oop", "class", "object", "inheritance", "polymorphism", "encapsulation", "init", "self"],
+      "example": "class Assistant:\n    def __init__(self, name):\n        self.name = name\n    def greet(self):\n        return f'Hi, I am {self.name}'"
+    },
+    {
+      "id": "py-07",
+      "topic": "Python Programming",
+      "question": "What are list comprehensions in Python?",
+      "alternate_questions": [
+        "Explain list comprehension with example",
+        "How to write concise loops in Python?",
+        "Dictionary comprehension in Python"
+      ],
+      "answer": "List comprehensions provide a concise, readable, and often faster way to create lists from existing iterables using the syntax `[expression for item in iterable if condition]`. Python also supports dictionary comprehensions (`{k: v ...}`) and set comprehensions (`{x ...}`).",
+      "simple_answer": "A list comprehension is a clean one-line shortcut for building a new list from a loop and an optional `if` filter.",
+      "keywords": ["list comprehension", "comprehension", "one line loop", "filter", "iterable"],
+      "example": "tokens = ['What', 'is', 'NLP', '?']\nclean = [t.lower() for t in tokens if t.isalpha()]  # ['what', 'is', 'nlp']"
+    },
+    {
+      "id": "py-08",
+      "topic": "Python Programming",
+      "question": "What are decorators in Python?",
+      "alternate_questions": [
+        "Explain Python decorators with @ syntax",
+        "How do Flask @app.route decorators work?",
+        "Higher-order functions and decorators"
+      ],
+      "answer": "A decorator in Python is a callable that takes another function, wraps or extends its behavior without modifying its source code, and returns a new function. Applied using `@decorator_name` above a function, decorators are widely used for Flask routing (`@app.route`), logging, authentication, and caching.",
+      "simple_answer": "A decorator is like gift-wrapping a function: it adds extra behavior (like timing, logging, or Flask URL routing) around the function without rewriting it.",
+      "keywords": ["decorator", "wrapper", "higher order function", "closure", "app.route", "functools"],
+      "example": "def log_call(fn):\n    def wrapper(*args, **kwargs):\n        print(f'Calling {fn.__name__}')\n        return fn(*args, **kwargs)\n    return wrapper"
+    },
+    {
+      "id": "py-09",
+      "topic": "Python Programming",
+      "question": "What are generators and the yield keyword in Python?",
+      "alternate_questions": [
+        "Explain yield vs return in Python",
+        "Why use Python generators?",
+        "Lazy evaluation in Python"
+      ],
+      "answer": "Generators are functions that use `yield` instead of `return` to produce a sequence of values lazily—one item at a time on demand—pausing execution state between calls. Unlike lists that store every item in RAM, generators use O(1) memory, making them ideal for streaming large datasets or logs.",
+      "simple_answer": "Instead of building a huge list in memory all at once, `yield` produces one value at a time only when requested, saving huge amounts of RAM.",
+      "keywords": ["generator", "yield", "lazy evaluation", "iterator", "memory efficient", "next"],
+      "example": "def batch_ids(n):\n    for i in range(n):\n        yield f'FAQ-{i:03d}'"
+    },
+    {
+      "id": "py-10",
+      "topic": "Python Programming",
+      "question": "How does exception handling work in Python?",
+      "alternate_questions": [
+        "Explain try except finally in Python",
+        "How to handle errors safely in Python?",
+        "Custom exceptions in Python"
+      ],
+      "answer": "Python handles runtime errors using `try`, `except`, `else`, and `finally` blocks. Code that might fail runs inside `try`, specific errors are caught in `except`, `else` executes only if no exception occurred, and `finally` always runs for cleanup. Always catch specific exceptions rather than bare `except:`.",
+      "simple_answer": "`try` runs risky code, `except` catches errors gracefully so your app doesn't crash, and `finally` runs cleanup code no matter what.",
+      "keywords": ["exception", "try", "except", "finally", "raise", "error handling", "valueerror"],
+      "example": "try:\n    score = float(user_input)\nexcept ValueError:\n    print('Please enter a valid number.')"
+    },
+    {
+      "id": "py-11",
+      "topic": "Python Programming",
+      "question": "How do file handling and context managers (with statement) work in Python?",
+      "alternate_questions": [
+        "Why use with open() in Python?",
+        "How to read and write JSON files in Python?",
+        "Explain context managers in Python"
+      ],
+      "answer": "Python's `with open(...)` syntax uses a context manager (`__enter__` and `__exit__`) to open a file and automatically close it once the block finishes, even if an exception occurs. Combined with the `json` module (`json.load` / `json.dump`), it safely persists structured application data.",
+      "simple_answer": "Using `with open(...)` guarantees Python automatically closes your file when you finish reading or writing, preventing memory leaks or file locks.",
+      "keywords": ["file handling", "with open", "context manager", "json", "read", "write"],
+      "example": "import json\nwith open('faqs.json', 'r', encoding='utf-8') as f:\n    data = json.load(f)"
+    },
+    {
+      "id": "py-12",
+      "topic": "Python Programming",
+      "question": "What are virtual environments and pip in Python?",
+      "alternate_questions": [
+        "Why use venv in Python projects?",
+        "Explain requirements.txt and pip",
+        "How to isolate Python dependencies?"
+      ],
+      "answer": "A Python virtual environment (`python -m venv venv`) creates an isolated directory with its own Python interpreter and installed packages so different projects do not clash over library versions. `pip` is Python's package manager, and `requirements.txt` records exact dependencies for reproducible builds.",
+      "simple_answer": "A virtual environment is a clean sandbox for each project's libraries so installing Flask 3 for one app won't break another project.",
+      "keywords": ["virtual environment", "venv", "pip", "requirements.txt", "dependencies", "packages"],
+      "example": "python -m venv venv\npip install -r requirements.txt"
+    },
+    {
+      "id": "ml-01",
+      "topic": "Machine Learning",
+      "question": "What is Machine Learning?",
+      "alternate_questions": [
+        "Define Machine Learning",
+        "How does Machine Learning differ from traditional programming?",
+        "Explain ML in simple terms"
+      ],
+      "answer": "Machine Learning (ML) is a subfield of Artificial Intelligence where algorithms learn patterns and decision rules directly from historical data rather than relying on explicitly hardcoded if-else rules. The trained model generalizes those learned patterns to make predictions or decisions on unseen data.",
+      "simple_answer": "Instead of writing strict rules by hand, Machine Learning feeds examples to an algorithm so the computer figures out the rules on its own.",
+      "keywords": ["machine learning", "ml", "patterns", "training data", "predictions", "generalize"],
+      "example": "Spam filter: Instead of listing every spam phrase, an ML model learns from 50,000 labeled emails to classify new emails."
+    },
+    {
+      "id": "ml-02",
+      "topic": "Machine Learning",
+      "question": "What is supervised learning and how does it compare to unsupervised and reinforcement learning?",
+      "alternate_questions": [
+        "Types of Machine Learning",
+        "Supervised vs unsupervised learning",
+        "Explain supervised learning"
+      ],
+      "answer": "In **Supervised Learning**, models train on labeled input-output pairs (e.g., predicting house prices or classifying spam). In **Unsupervised Learning**, models discover hidden structure in unlabeled data (e.g., customer clustering or PCA). In **Reinforcement Learning**, an agent learns sequential actions by receiving rewards or penalties from an environment.",
+      "simple_answer": "Supervised = learning with an answer key (labels); Unsupervised = finding hidden groups without answers; Reinforcement = learning by trial, error, and rewards.",
+      "keywords": ["supervised learning", "unsupervised learning", "reinforcement learning", "labeled data", "clustering", "classification"],
+      "example": "Supervised: Predicting student pass/fail from study hours. Unsupervised: Grouping students by learning style."
+    },
+    {
+      "id": "ml-03",
+      "topic": "Machine Learning",
+      "question": "What is the difference between Regression and Classification?",
+      "alternate_questions": [
+        "Regression vs classification in ML",
+        "When to use regression or classification?",
+        "Examples of classification and regression"
+      ],
+      "answer": "Both are supervised learning tasks, but **Regression** predicts continuous numerical values (e.g., salary, temperature, stock price), evaluated with metrics like RMSE or R². **Classification** predicts discrete class labels or probabilities (e.g., sentiment positive/negative, disease yes/no), evaluated with accuracy, F1-score, or ROC-AUC.",
+      "simple_answer": "Regression predicts a number (like '₹45,000 salary'), while Classification predicts a category (like 'Spam' or 'Not Spam').",
+      "keywords": ["regression", "classification", "continuous", "discrete", "categories", "labels", "linear regression", "logistic regression"],
+      "example": "Predicting house price = Regression. Predicting whether a loan will default = Classification."
+    },
+    {
+      "id": "ml-04",
+      "topic": "Machine Learning",
+      "question": "What are overfitting and underfitting in Machine Learning?",
+      "alternate_questions": [
+        "How to prevent overfitting?",
+        "Overfitting vs underfitting explained",
+        "Why does my model perform well on training data but poorly on test data?"
+      ],
+      "answer": "**Overfitting** happens when a model memorizes noise and specifics in the training set, achieving high training accuracy but poor test generalization. **Underfitting** occurs when a model is too simple to capture underlying patterns, performing poorly on both train and test sets. Fixes for overfitting include more data, regularization (L1/L2), pruning, dropout, and cross-validation.",
+      "simple_answer": "Overfitting is memorizing exam answers word-for-word without understanding; underfitting is barely studying at all. Good models learn general concepts.",
+      "keywords": ["overfitting", "underfitting", "generalization", "regularization", "noise", "training error", "test error"],
+      "example": "A degree-15 polynomial fitting 10 noisy points curves wildly (overfitting), whereas a straight line misses a clear parabola (underfitting)."
+    },
+    {
+      "id": "ml-05",
+      "topic": "Machine Learning",
+      "question": "What is the Bias-Variance Tradeoff?",
+      "alternate_questions": [
+        "Explain bias and variance in ML",
+        "High bias vs high variance",
+        "Relationship between bias, variance, and model complexity"
+      ],
+      "answer": "**Bias** is error from overly simplistic assumptions (causing underfitting), while **Variance** is sensitivity to small fluctuations in the training set (causing overfitting). Total prediction error equals `Bias² + Variance + Irreducible Error`. Increasing model complexity usually reduces bias while increasing variance, so ML engineers tune hyperparameters to find the sweet spot.",
+      "simple_answer": "High bias means the model consistently misses the target (too rigid); high variance means its predictions scatter wildly when training data changes slightly.",
+      "keywords": ["bias", "variance", "tradeoff", "complexity", "underfitting", "overfitting"],
+      "example": "Linear regression on nonlinear data has high bias; an unpruned deep decision tree has high variance."
+    },
+    {
+      "id": "ml-06",
+      "topic": "Machine Learning",
+      "question": "Why do we use train-test split and cross-validation?",
+      "alternate_questions": [
+        "Explain k-fold cross validation",
+        "Why split data into train, validation, and test sets?",
+        "Preventing data leakage in ML"
+      ],
+      "answer": "Splitting data into training, validation, and test sets ensures we evaluate a model on unseen data and avoid overly optimistic metrics. **K-Fold Cross-Validation** splits data into `k` folds, training on `k-1` folds and validating on the remaining fold across `k` iterations, giving a much more reliable performance estimate on limited datasets.",
+      "simple_answer": "You don't grade a student using the exact same homework questions they memorized; train-test split and k-fold cross-validation test your model on fresh data.",
+      "keywords": ["train test split", "cross validation", "k-fold", "validation set", "data leakage", "sklearn"],
+      "example": "from sklearn.model_selection import train_test_split\nX_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2, random_state=42)"
+    },
+    {
+      "id": "ml-07",
+      "topic": "Machine Learning",
+      "question": "What are Decision Trees and Random Forests?",
+      "alternate_questions": [
+        "Explain Random Forest algorithm",
+        "How does a Decision Tree split nodes?",
+        "Bagging vs single decision tree"
+      ],
+      "answer": "A **Decision Tree** splits data recursively using features that maximize information gain or minimize Gini impurity/entropy. Because single trees easily overfit, a **Random Forest** builds an ensemble of many decorrelated trees on bootstrapped data samples and random feature subsets (bagging), averaging or majority-voting their predictions for high accuracy.",
+      "simple_answer": "A Decision Tree asks a flowchart of yes/no questions; a Random Forest asks hundreds of diverse trees and takes their majority vote.",
+      "keywords": ["decision tree", "random forest", "gini", "entropy", "bagging", "ensemble"],
+      "example": "from sklearn.ensemble import RandomForestClassifier\nclf = RandomForestClassifier(n_estimators=100, random_state=42)"
+    },
+    {
+      "id": "ml-08",
+      "topic": "Machine Learning",
+      "question": "How does Support Vector Machine (SVM) work?",
+      "alternate_questions": [
+        "Explain SVM and kernel trick",
+        "What are support vectors and hyperplane?",
+        "Support Vector Classifier"
+      ],
+      "answer": "A Support Vector Machine (SVM) finds the optimal separating hyperplane that maximizes the margin between classes. The closest boundary points are called **support vectors**. For non-linearly separable data, SVM applies the **kernel trick** (e.g., RBF, Polynomial) to implicitly map features into higher dimensions where classes become separable.",
+      "simple_answer": "SVM draws the widest possible dividing street (margin) between two classes, and uses kernels to bend boundaries when straight lines aren't enough.",
+      "keywords": ["svm", "support vector machine", "hyperplane", "margin", "kernel trick", "rbf"],
+      "example": "SVC(kernel='rbf', C=1.0) separates circular clusters in 2D space."
+    },
+    {
+      "id": "ml-09",
+      "topic": "Machine Learning",
+      "question": "What is K-Means Clustering?",
+      "alternate_questions": [
+        "How does K-Means algorithm work?",
+        "Explain elbow method in clustering",
+        "Unsupervised clustering with K-Means"
+      ],
+      "answer": "K-Means is an unsupervised clustering algorithm that partitions data into `K` clusters by: (1) initializing `K` centroids, (2) assigning each point to its nearest centroid (Euclidean distance), and (3) updating each centroid to the mean of its assigned points until convergence. The **Elbow Method** and Silhouette Score help choose `K`.",
+      "simple_answer": "K-Means drops K center flags on your data, groups points to the nearest flag, and keeps shifting the flags to the center of each group until they stop moving.",
+      "keywords": ["k-means", "clustering", "centroids", "elbow method", "silhouette", "unsupervised"],
+      "example": "from sklearn.cluster import KMeans\nkmeans = KMeans(n_clusters=3, random_state=42).fit(X)"
+    },
+    {
+      "id": "ml-10",
+      "topic": "Machine Learning",
+      "question": "What are Precision, Recall, F1-Score, and Confusion Matrix?",
+      "alternate_questions": [
+        "Classification evaluation metrics explained",
+        "When to use F1 score instead of accuracy?",
+        "Precision vs recall"
+      ],
+      "answer": "A **Confusion Matrix** summarizes TP, FP, TN, and FN. **Precision** (`TP / (TP + FP)`) measures how many predicted positives are truly positive (crucial for spam detection). **Recall** (`TP / (TP + FN)`) measures how many actual positives were caught (crucial for cancer screening). **F1-Score** is their harmonic mean, ideal for imbalanced datasets where accuracy misleads.",
+      "simple_answer": "Precision asks 'When I say Yes, how often am I right?', Recall asks 'Out of all real Yes cases, how many did I catch?', and F1 balances both.",
+      "keywords": ["precision", "recall", "f1 score", "confusion matrix", "accuracy", "imbalanced data", "roc auc"],
+      "example": "If 99% of transactions are genuine, predicting 'genuine' always gives 99% accuracy but 0% fraud recall—F1 exposes that failure."
+    },
+    {
+      "id": "ml-11",
+      "topic": "Machine Learning",
+      "question": "What is Gradient Descent?",
+      "alternate_questions": [
+        "How does gradient descent optimize loss?",
+        "Batch vs Stochastic vs Mini-batch gradient descent",
+        "Explain learning rate in gradient descent"
+      ],
+      "answer": "Gradient Descent is an iterative optimization algorithm that minimizes a model's loss function by computing the gradient (slope) with respect to parameters and stepping in the opposite direction: `w = w - lr * grad`. Variants include Batch GD, Stochastic GD (SGD), and Mini-Batch GD. The **learning rate** controls step size—too large diverges, too small converges slowly.",
+      "simple_answer": "Imagine walking blindfolded down a misty hill by feeling the slope under your feet and taking steps downhill—that's gradient descent minimizing model error.",
+      "keywords": ["gradient descent", "optimization", "learning rate", "loss function", "sgd", "mini-batch"],
+      "example": "theta = theta - 0.01 * gradient"
+    },
+    {
+      "id": "ml-12",
+      "topic": "Machine Learning",
+      "question": "What is Feature Engineering and Feature Scaling?",
+      "alternate_questions": [
+        "Why is feature scaling important?",
+        "StandardScaler vs MinMaxScaler",
+        "One-hot encoding and feature selection"
+      ],
+      "answer": "**Feature Engineering** transforms raw data into informative features (e.g., encoding categories, extracting dates, interaction terms). **Feature Scaling** puts numeric features on comparable scales using Standardization (`StandardScaler`, zero mean, unit variance) or Normalization (`MinMaxScaler`, range `[0, 1]`), which is essential for distance-based models (KNN, SVM, K-Means) and gradient descent.",
+      "simple_answer": "Feature engineering builds better clues from raw columns, and feature scaling stops big numbers (like salary 80,000) from overpowering small numbers (like age 25).",
+      "keywords": ["feature engineering", "feature scaling", "standardscaler", "minmaxscaler", "one-hot encoding"],
+      "example": "from sklearn.preprocessing import StandardScaler\nX_scaled = StandardScaler().fit_transform(X)"
+    },
+    {
+      "id": "dl-01",
+      "topic": "Deep Learning",
+      "question": "What is Deep Learning?",
+      "alternate_questions": [
+        "Define Deep Learning",
+        "How is Deep Learning different from Machine Learning?",
+        "Why use deep neural networks?"
+      ],
+      "answer": "Deep Learning is a specialized branch of Machine Learning that uses multi-layered artificial neural networks to automatically learn hierarchical representations directly from raw data such as images, audio, and text. Early layers detect simple edges or patterns, while deeper layers compose them into complex concepts without manual feature engineering.",
+      "simple_answer": "Deep Learning stacks many layers of artificial neurons so the computer automatically learns both simple clues and high-level concepts from raw images, speech, or text.",
+      "keywords": ["deep learning", "dl", "multi-layer", "representation learning", "neural networks"],
+      "example": "In face recognition, layer 1 detects edges, layer 3 detects eyes/noses, and deeper layers identify faces."
+    },
+    {
+      "id": "dl-02",
+      "topic": "Deep Learning",
+      "question": "What is a neural network?",
+      "alternate_questions": [
+        "Explain Artificial Neural Network (ANN) architecture",
+        "How do neurons, weights, and biases work?",
+        "Input, hidden, and output layers"
+      ],
+      "answer": "An Artificial Neural Network (ANN) consists of interconnected layers of nodes (neurons): an **input layer**, one or more **hidden layers**, and an **output layer**. Each connection has a learnable **weight**, each neuron adds a **bias** to the weighted sum (`z = W·x + b`), and an **activation function** introduces non-linearity so the network can approximate complex functions.",
+      "simple_answer": "A neural network is a layered web of math nodes: each node multiplies inputs by weights, adds a bias, applies an activation function, and passes signals forward.",
+      "keywords": ["neural network", "ann", "neuron", "weights", "bias", "hidden layer", "perceptron"],
+      "example": "output = activation(w1*x1 + w2*x2 + b)"
+    },
+    {
+      "id": "dl-03",
+      "topic": "Deep Learning",
+      "question": "What are activation functions like ReLU, Sigmoid, Tanh, and Softmax?",
+      "alternate_questions": [
+        "Why do neural networks need activation functions?",
+        "ReLU vs Sigmoid vs Softmax",
+        "Non-linearity in neural networks"
+      ],
+      "answer": "Activation functions introduce non-linearity so deep networks don't collapse into a single linear equation. **ReLU** (`max(0, x)`) is the default for hidden layers because it avoids saturation for positive inputs. **Sigmoid** squashes outputs to `(0, 1)` for binary classification. **Tanh** outputs `(-1, 1)`. **Softmax** converts logits into a probability distribution summing to 1 for multi-class output.",
+      "simple_answer": "Without activation functions, a deep network is just a straight line. ReLU turns off negative signals in hidden layers, while Sigmoid and Softmax turn final scores into probabilities.",
+      "keywords": ["activation function", "relu", "sigmoid", "tanh", "softmax", "non-linearity"],
+      "example": "Softmax([2.0, 1.0, 0.1]) -> [0.659, 0.242, 0.099] (probabilities summing to 1.0)"
+    },
+    {
+      "id": "dl-04",
+      "topic": "Deep Learning",
+      "question": "How does backpropagation work?",
+      "alternate_questions": [
+        "Explain forward pass and backward pass",
+        "Chain rule in backpropagation",
+        "How do neural networks learn weights?"
+      ],
+      "answer": "Training happens in two passes: during the **forward pass**, inputs flow through layers to compute a prediction and a loss value. During **backpropagation**, the algorithm applies the calculus **chain rule** backward from the output loss to compute the gradient of the loss with respect to every weight and bias, enabling optimizers to update weights and reduce error.",
+      "simple_answer": "Forward pass makes a guess and measures the mistake; backpropagation traces that mistake backward through every layer so each weight knows how much to adjust.",
+      "keywords": ["backpropagation", "chain rule", "gradients", "forward pass", "backward pass", "training"],
+      "example": "loss.backward() in PyTorch computes gradients for every parameter automatically."
+    },
+    {
+      "id": "dl-05",
+      "topic": "Deep Learning",
+      "question": "What is a Convolutional Neural Network (CNN)?",
+      "alternate_questions": [
+        "How do CNNs process images?",
+        "Explain convolution, pooling, and feature maps",
+        "CNN architecture for computer vision"
+      ],
+      "answer": "A Convolutional Neural Network (CNN) is designed for spatial grid data like images. **Convolutional layers** slide small learnable filters (kernels) across the image to build feature maps detecting edges, textures, and shapes. **Pooling layers** (like MaxPool) downsample spatial dimensions to reduce computation and add translation invariance, followed by fully connected layers for classification.",
+      "simple_answer": "A CNN scans small magnifying-glass filters across an image to spot edges and patterns regardless of where the object sits in the frame.",
+      "keywords": ["cnn", "convolutional neural network", "filter", "kernel", "pooling", "image classification"],
+      "example": "Architectures like ResNet, VGG, and EfficientNet use stacked CNN blocks for image recognition."
+    },
+    {
+      "id": "dl-06",
+      "topic": "Deep Learning",
+      "question": "What are RNNs and LSTMs?",
+      "alternate_questions": [
+        "Recurrent Neural Networks vs LSTM",
+        "How do neural networks handle sequential data?",
+        "Why was LSTM invented?"
+      ],
+      "answer": "**Recurrent Neural Networks (RNNs)** process sequential data (text, time series) step-by-step while maintaining a hidden state as memory. Vanilla RNNs suffer from vanishing gradients over long sequences. **Long Short-Term Memory (LSTM)** networks solve this using forget, input, and output gates to selectively retain or discard long-range context.",
+      "simple_answer": "RNNs read sequences word-by-word using short-term memory, while LSTMs add smart memory gates to remember important clues from much earlier in a sentence.",
+      "keywords": ["rnn", "lstm", "recurrent neural network", "sequence", "hidden state", "gates", "time series"],
+      "example": "Predicting next-day stock trends or sequence tagging in text."
+    },
+    {
+      "id": "dl-07",
+      "topic": "Deep Learning",
+      "question": "What is the Transformer architecture and Self-Attention?",
+      "alternate_questions": [
+        "Explain Attention is All You Need",
+        "How do Transformers differ from RNNs?",
+        "What is self-attention in deep learning?"
+      ],
+      "answer": "Introduced in 2017 ('Attention Is All You Need'), the **Transformer** replaces sequential recurrence with **Self-Attention**, letting every token attend to all other tokens in parallel using Query, Key, and Value projections plus positional encodings. This enables massive parallel GPU training and powers modern LLMs like GPT, Gemini, and BERT.",
+      "simple_answer": "Instead of reading words one at a time like an RNN, a Transformer looks at the whole sentence at once and uses self-attention to figure out which words relate most strongly to each other.",
+      "keywords": ["transformer", "self-attention", "attention", "query key value", "positional encoding", "bert", "gpt"],
+      "example": "In 'The animal didn't cross the street because it was tired', attention links 'it' strongly to 'animal'."
+    },
+    {
+      "id": "dl-08",
+      "topic": "Deep Learning",
+      "question": "What are Loss Functions like Cross-Entropy and MSE?",
+      "alternate_questions": [
+        "MSE vs Cross-Entropy loss",
+        "How do we measure neural network error?",
+        "Binary cross entropy vs categorical cross entropy"
+      ],
+      "answer": "A **Loss Function** quantifies how far a model's prediction is from the ground truth. **Mean Squared Error (MSE)** averages squared differences and suits regression. **Cross-Entropy Loss** (Binary or Categorical) measures divergence between predicted probabilities and true class labels, heavily penalizing confident wrong predictions in classification.",
+      "simple_answer": "The loss function is the scoreboard of mistakes: MSE measures numeric distance for regression, while Cross-Entropy measures probability mistakes for classification.",
+      "keywords": ["loss function", "cross entropy", "mse", "mean squared error", "objective function"],
+      "example": "Predicting 0.01 probability for the true class produces a very large Cross-Entropy penalty."
+    },
+    {
+      "id": "dl-09",
+      "topic": "Deep Learning",
+      "question": "What are Optimizers like SGD, Momentum, RMSprop, and Adam?",
+      "alternate_questions": [
+        "Why is Adam optimizer so popular?",
+        "SGD vs Adam in Deep Learning",
+        "Adaptive learning rate optimizers"
+      ],
+      "answer": "Optimizers use computed gradients to update network weights. **SGD with Momentum** accelerates along consistent directions and dampens oscillations. **RMSprop** scales learning rates per parameter using recent gradient magnitudes. **Adam** (Adaptive Moment Estimation) combines Momentum and RMSprop, making it the default go-to optimizer for fast, stable convergence.",
+      "simple_answer": "Optimizers decide how weights update from gradients; Adam is the most popular because it automatically adapts step sizes for each weight and remembers momentum.",
+      "keywords": ["optimizer", "adam", "sgd", "momentum", "rmsprop", "adaptive learning rate"],
+      "example": "optimizer = torch.optim.Adam(model.parameters(), lr=1e-3)"
+    },
+    {
+      "id": "dl-10",
+      "topic": "Deep Learning",
+      "question": "What are Dropout and Batch Normalization?",
+      "alternate_questions": [
+        "How does Dropout prevent overfitting?",
+        "Why use Batch Normalization in deep networks?",
+        "Regularization techniques in Deep Learning"
+      ],
+      "answer": "**Dropout** randomly zeroes a fraction `p` (e.g., 0.2–0.5) of neuron activations during each training step so neurons cannot co-adapt, reducing overfitting. **Batch Normalization** normalizes layer inputs per mini-batch to zero mean and unit variance with learnable scale/shift parameters, stabilizing training and allowing higher learning rates.",
+      "simple_answer": "Dropout randomly turns off some neurons during training so the network doesn't rely on a few memorized paths; BatchNorm keeps signal values balanced across layers.",
+      "keywords": ["dropout", "batch normalization", "regularization", "overfitting", "mini-batch"],
+      "example": "nn.Dropout(p=0.3) is active during training and automatically disabled during inference."
+    },
+    {
+      "id": "dl-11",
+      "topic": "Deep Learning",
+      "question": "What is Transfer Learning?",
+      "alternate_questions": [
+        "Explain fine-tuning pretrained models",
+        "Why use transfer learning in Deep Learning?",
+        "Pretrained models like ResNet or BERT"
+      ],
+      "answer": "Transfer Learning reuses weights from a large model pretrained on massive datasets (e.g., ResNet on ImageNet or BERT on Wikipedia) and adapts them to a new target task with limited labeled data. You either freeze early feature layers and train a new classification head, or fine-tune the whole network with a small learning rate.",
+      "simple_answer": "Instead of training a deep model from scratch for days, transfer learning starts with a smart pretrained model and fine-tunes it for your specific task.",
+      "keywords": ["transfer learning", "fine tuning", "pretrained", "feature extraction", "imagenet", "bert"],
+      "example": "Fine-tuning a pretrained Vision Transformer on 1,000 medical X-rays instead of training from random weights."
+    },
+    {
+      "id": "dl-12",
+      "topic": "Deep Learning",
+      "question": "What are Vanishing and Exploding Gradients?",
+      "alternate_questions": [
+        "Why do deep networks stop learning with sigmoid?",
+        "How do residual connections and gradient clipping help?",
+        "Vanishing gradient problem explained"
+      ],
+      "answer": "During backpropagation through many layers, repeatedly multiplying small derivatives (< 1, like Sigmoid's max 0.25) causes gradients to shrink exponentially (**vanishing gradients**), stalling early-layer updates. Conversely, large weights cause gradients to grow exponentially (**exploding gradients**), yielding NaN losses. Solutions include **ReLU**, **Residual (skip) connections**, **BatchNorm**, **Xavier/He initialization**, and **gradient clipping**.",
+      "simple_answer": "As error signals travel backward through many layers, they can either shrink to zero (vanishing, so early layers stop learning) or blow up to infinity (exploding).",
+      "keywords": ["vanishing gradient", "exploding gradient", "skip connection", "resnet", "gradient clipping", "he initialization"],
+      "example": "ResNet adds skip connections `y = F(x) + x` so gradients flow directly to early layers."
+    },
+    {
+      "id": "ds-01",
+      "topic": "Data Science",
+      "question": "What is Data Science?",
+      "alternate_questions": [
+        "Define Data Science",
+        "What does a Data Scientist do?",
+        "Difference between Data Science and Machine Learning"
+      ],
+      "answer": "Data Science is an interdisciplinary field combining statistics, programming, data engineering, visualization, and Machine Learning to extract actionable insights and predictive value from structured and unstructured data. It spans the entire lifecycle from business framing and cleaning to modeling, storytelling, and deployment.",
+      "simple_answer": "Data Science turns messy raw data into clear answers, charts, and predictive models that help organizations make smarter decisions.",
+      "keywords": ["data science", "statistics", "insights", "analytics", "data scientist", "lifecycle"],
+      "example": "Analyzing customer churn data to identify why users cancel subscriptions and building a retention model."
+    },
+    {
+      "id": "ds-02",
+      "topic": "Data Science",
+      "question": "What is EDA (Exploratory Data Analysis)?",
+      "alternate_questions": [
+        "Explain Exploratory Data Analysis",
+        "Steps in EDA",
+        "Why perform EDA before modeling?"
+      ],
+      "answer": "Exploratory Data Analysis (EDA) is the critical first investigation of a dataset using summary statistics (`describe()`, mean, median, skew) and visualizations (histograms, boxplots, scatter plots, correlation heatmaps). EDA uncovers distributions, missing values, outliers, data errors, and relationships before choosing or training ML models.",
+      "simple_answer": "EDA is getting to know your dataset first—checking averages, missing cells, weird spikes, and charts—before building any ML model.",
+      "keywords": ["eda", "exploratory data analysis", "summary statistics", "heatmap", "boxplot", "distribution"],
+      "example": "df.info(), df.describe(), and sns.heatmap(df.corr(), annot=True)"
+    },
+    {
+      "id": "ds-03",
+      "topic": "Data Science",
+      "question": "How do you handle missing values in a dataset?",
+      "alternate_questions": [
+        "Strategies for missing data imputation",
+        "Mean vs median imputation",
+        "Dropna vs fillna in Pandas"
+      ],
+      "answer": "Missing values can be handled by: (1) **Deletion** (`dropna`) if missingness is tiny and random, (2) **Simple Imputation** (`mean` for symmetric numbers, `median` for skewed data, `mode` for categories), (3) **Model-based Imputation** (KNN Imputer or IterativeImputer), or (4) adding a binary missing-indicator flag when missingness itself carries signal. Always fit imputers only on training data.",
+      "simple_answer": "You can remove rows with rare gaps, fill numeric gaps with the median/mean, fill categories with the most common value, or predict missing values using KNN.",
+      "keywords": ["missing values", "imputation", "dropna", "fillna", "median", "knn imputer", "null"],
+      "example": "df['age'] = df['age'].fillna(df['age'].median())"
+    },
+    {
+      "id": "ds-04",
+      "topic": "Data Science",
+      "question": "How do you detect and handle outliers?",
+      "alternate_questions": [
+        "IQR method and Z-score for outliers",
+        "What is an outlier in data?",
+        "Should you always remove outliers?"
+      ],
+      "answer": "Outliers are extreme values far from the bulk of data. Common detection methods include **Boxplots / IQR** (values outside `[Q1 - 1.5*IQR, Q3 + 1.5*IQR]`), **Z-score** (`|z| > 3` for normal distributions), and **Isolation Forest**. Never blindly delete outliers—first verify whether they are data-entry errors or genuine rare events (like fraud), then cap (winsorize), log-transform, or use robust models.",
+      "simple_answer": "Outliers are extreme values far from the rest; detect them with IQR boxplots or Z-scores, and verify if they are typos or real anomalies before capping or removing them.",
+      "keywords": ["outlier", "iqr", "z-score", "boxplot", "winsorize", "anomaly"],
+      "example": "Q1, Q3 = df['income'].quantile([0.25, 0.75])\nIQR = Q3 - Q1"
+    },
+    {
+      "id": "ds-05",
+      "topic": "Data Science",
+      "question": "What is the difference between Normalization and Standardization?",
+      "alternate_questions": [
+        "Normalization vs Standardization",
+        "When to use MinMax scaling vs Z-score scaling?",
+        "Data scaling in Data Science"
+      ],
+      "answer": "**Normalization (Min-Max Scaling)** rescales features to a fixed range such as `[0, 1]` via `(x - min) / (max - min)`—great for bounded inputs like image pixels, though sensitive to outliers. **Standardization (Z-score Scaling)** centers data to mean `0` and standard deviation `1` via `(x - mean) / std`, preserving outlier spacing and working well for linear models, SVM, and PCA.",
+      "simple_answer": "Normalization squeezes values into `[0, 1]`; Standardization centers values around 0 with a standard deviation of 1.",
+      "keywords": ["normalization", "standardization", "minmax", "z-score", "scaling"],
+      "example": "Image pixels [0..255] -> normalize to [0..1]. Tabular numeric features -> standardize with StandardScaler."
+    },
+    {
+      "id": "ds-06",
+      "topic": "Data Science",
+      "question": "What does 'Correlation does not imply Causation' mean?",
+      "alternate_questions": [
+        "Correlation vs causation explained",
+        "Pearson vs Spearman correlation",
+        "Confounding variables in statistics"
+      ],
+      "answer": "**Correlation** measures whether two variables move together (Pearson for linear, Spearman for monotonic rank), ranging from `-1` to `+1`. **Causation** means one variable directly produces a change in the other. Two correlated variables may simply share a hidden **confounding variable**; proving causation requires controlled A/B experiments or causal inference.",
+      "simple_answer": "Just because two numbers rise together (like ice cream sales and sunburns) doesn't mean one causes the other—a third factor (hot summer weather) drives both.",
+      "keywords": ["correlation", "causation", "pearson", "spearman", "confounding", "ab testing"],
+      "example": "df.corr(method='pearson') shows linear relationships, not cause-and-effect."
+    },
+    {
+      "id": "ds-07",
+      "topic": "Data Science",
+      "question": "What are Hypothesis Testing and p-value?",
+      "alternate_questions": [
+        "Explain null hypothesis and p-value",
+        "What does p < 0.05 mean?",
+        "Statistical significance in A/B testing"
+      ],
+      "answer": "Hypothesis testing checks whether an observed effect is statistically significant or due to random chance. You start with a **Null Hypothesis ($H_0$)** (no effect) and an **Alternative Hypothesis ($H_1$)**. The **p-value** is the probability of observing results at least as extreme assuming $H_0$ is true. If `p < alpha` (commonly `0.05`), you reject $H_0$.",
+      "simple_answer": "A p-value tells you how surprising your result would be if nothing special were happening; if p < 0.05, the difference is unlikely to be pure luck.",
+      "keywords": ["hypothesis testing", "p-value", "null hypothesis", "alpha", "statistical significance", "t-test"],
+      "example": "In an A/B test on button color, p = 0.012 (< 0.05) indicates conversion lift is statistically significant."
+    },
+    {
+      "id": "ds-08",
+      "topic": "Data Science",
+      "question": "What is Dimensionality Reduction and PCA?",
+      "alternate_questions": [
+        "Explain Principal Component Analysis (PCA)",
+        "Curse of dimensionality in ML",
+        "How does PCA reduce features?"
+      ],
+      "answer": "High-dimensional data suffers from the **curse of dimensionality** (sparse data, slower training, overfitting). **Principal Component Analysis (PCA)** is an unsupervised linear technique that projects correlated features onto orthogonal axes called Principal Components ordered by maximum retained variance, letting you compress 100 features into, say, 10 while keeping 95% of variance.",
+      "simple_answer": "PCA combines many overlapping columns into a smaller set of summary axes that keep almost all the important variation in your data.",
+      "keywords": ["pca", "principal component analysis", "dimensionality reduction", "variance", "curse of dimensionality"],
+      "example": "from sklearn.decomposition import PCA\nX_reduced = PCA(n_components=0.95).fit_transform(X_scaled)"
+    },
+    {
+      "id": "ds-09",
+      "topic": "Data Science",
+      "question": "What are essential Pandas DataFrame operations?",
+      "alternate_questions": [
+        "Explain Pandas groupby, merge, and loc/iloc",
+        "How to clean data with Pandas?",
+        "Pandas DataFrame basics"
+      ],
+      "answer": "Pandas is Python's core tabular data library built around `Series` and `DataFrame`. Key operations include label/position indexing (`loc` vs `iloc`), filtering (`df[df['score'] > 80]`), grouping and aggregating (`groupby().agg()`), combining tables (`merge`, `concat`), and reshaping (`pivot_table`).",
+      "simple_answer": "Pandas works like programmable Excel in Python—letting you filter rows, group by category, join tables, and compute averages in a single line.",
+      "keywords": ["pandas", "dataframe", "groupby", "merge", "loc", "iloc", "pivot"],
+      "example": "df.groupby('topic')['confidence'].mean().sort_values(ascending=False)"
+    },
+    {
+      "id": "ds-10",
+      "topic": "Data Science",
+      "question": "What are best practices for Data Visualization?",
+      "alternate_questions": [
+        "Which chart should I choose in Data Science?",
+        "Matplotlib vs Seaborn vs Plotly",
+        "Choosing the right plot for data"
+      ],
+      "answer": "Choose charts to match the question: **Histograms/KDE** for single-variable distributions, **Box/Violin plots** for comparing distributions and outliers across groups, **Bar charts** for categorical counts, **Line charts** for time trends, and **Scatter plots/Heatmaps** for relationships. Always label axes, start bar axes at zero, and avoid clutter.",
+      "simple_answer": "Use line plots for time, bar charts for categories, histograms for distributions, and scatter plots to compare two numeric variables.",
+      "keywords": ["visualization", "matplotlib", "seaborn", "plotly", "histogram", "scatter plot", "bar chart"],
+      "example": "sns.boxplot(data=df, x='topic', y='confidence')"
+    },
+    {
+      "id": "ds-11",
+      "topic": "Data Science",
+      "question": "What is the End-to-End Data Science Project Lifecycle?",
+      "alternate_questions": [
+        "Steps in a Data Science project",
+        "Explain CRISP-DM lifecycle",
+        "From problem statement to deployment in Data Science"
+      ],
+      "answer": "Following **CRISP-DM**, an end-to-end project moves through: (1) Business Understanding & metric definition, (2) Data Collection, (3) Data Cleaning & EDA, (4) Feature Engineering, (5) Model Training & Validation, (6) Evaluation against business KPIs, (7) Deployment (API/dashboard), and (8) Monitoring for data drift.",
+      "simple_answer": "A Data Science project starts with a clear question, collects and cleans data, explores patterns, trains and evaluates models, and deploys the solution with ongoing monitoring.",
+      "keywords": ["lifecycle", "crisp-dm", "deployment", "monitoring", "data drift", "pipeline"],
+      "example": "This AI Doubt Assistant follows the full lifecycle: JSON KB -> NLP pipeline -> Flask API -> React UI -> Analytics monitoring."
+    },
+    {
+      "id": "ds-12",
+      "topic": "Data Science",
+      "question": "What is the difference between SQL and NoSQL databases in Data Science?",
+      "alternate_questions": [
+        "SQL vs NoSQL vs JSON storage",
+        "When to use relational vs document databases?",
+        "Databases used in Data Science"
+      ],
+      "answer": "**SQL** databases (PostgreSQL, MySQL) store structured data in relational tables with fixed schemas and ACID transactions—ideal for analytics joins and transactional data. **NoSQL** databases (MongoDB, Redis) store flexible JSON documents, key-value pairs, or graphs—ideal for unstructured logs, rapid schema evolution, and horizontal scaling.",
+      "simple_answer": "SQL uses strict tables and columns great for structured reporting; NoSQL stores flexible JSON-like documents great for fast-changing or unstructured data.",
+      "keywords": ["sql", "nosql", "relational", "mongodb", "postgresql", "schema", "json"],
+      "example": "User analytics tables fit SQL; nested chatbot logs and JSON knowledge bases fit document/JSON storage."
+    },
+    {
+      "id": "nlp-01",
+      "topic": "Natural Language Processing",
+      "question": "What is NLP (Natural Language Processing)?",
+      "alternate_questions": [
+        "Define Natural Language Processing",
+        "Real-world applications of NLP",
+        "How do computers understand human language?"
+      ],
+      "answer": "Natural Language Processing (NLP) is a branch of AI that enables computers to read, clean, analyze, understand, and generate human language (text and speech). Core NLP tasks include tokenization, sentiment analysis, named entity recognition, question answering, machine translation, and retrieval-based chatbots like this assistant.",
+      "simple_answer": "NLP teaches computers to understand human languages—powering chatbots, spellcheckers, translation apps, and sentiment detectors.",
+      "keywords": ["nlp", "natural language processing", "text", "human language", "chatbot", "linguistics"],
+      "example": "When you ask a doubt here, NLP cleans your sentence, recognizes your intent, and matches the best answer."
+    },
+    {
+      "id": "nlp-02",
+      "topic": "Natural Language Processing",
+      "question": "What is tokenization in NLP?",
+      "alternate_questions": [
+        "Explain word and sentence tokenization",
+        "How does NLTK tokenize text?",
+        "Subword tokenization BPE"
+      ],
+      "answer": "Tokenization splits raw text into smaller meaningful units called **tokens**—such as sentences (sentence tokenization), words/punctuation (word tokenization via NLTK `word_tokenize`), or subwords (BPE/WordPiece used in LLMs). Tokenization is the foundational first step before stopword filtering, lemmatization, or vectorization.",
+      "simple_answer": "Tokenization chops a full sentence into individual pieces (words or subwords) so an algorithm can count and process them.",
+      "keywords": ["tokenization", "tokens", "word_tokenize", "sentence tokenization", "subword", "nltk"],
+      "example": "'What is NLP?' -> ['What', 'is', 'NLP', '?']"
+    },
+    {
+      "id": "nlp-03",
+      "topic": "Natural Language Processing",
+      "question": "What is stopword removal in NLP?",
+      "alternate_questions": [
+        "Why remove stopwords?",
+        "Examples of stopwords in NLTK",
+        "When should you NOT remove stopwords?"
+      ],
+      "answer": "Stopword removal filters out high-frequency, low-information words such as 'is', 'the', 'a', 'in', and 'of' so models focus on content-bearing terms. Using NLTK's stopword list reduces vocabulary size and noise in TF-IDF search, though for tasks like sentiment analysis or question negation ('not good'), you should keep negation words like 'not' and 'no'.",
+      "simple_answer": "Stopword removal drops common filler words ('the', 'is', 'an') so search algorithms focus on the important topic keywords.",
+      "keywords": ["stopwords", "stopword removal", "noise", "filtering", "nltk stopwords"],
+      "example": "['what', 'is', 'machine', 'learning'] -> ['machine', 'learning']"
+    },
+    {
+      "id": "nlp-04",
+      "topic": "Natural Language Processing",
+      "question": "What is the difference between Stemming and Lemmatization?",
+      "alternate_questions": [
+        "Stemming vs lemmatization in NLTK",
+        "Explain WordNetLemmatizer",
+        "Which is better: stemming or lemmatization?"
+      ],
+      "answer": "Both reduce words to a base form. **Stemming** (e.g., PorterStemmer) chops off prefixes/suffixes using crude heuristics, which is fast but can yield non-words (`'studies' -> 'studi'`). **Lemmatization** (e.g., NLTK `WordNetLemmatizer`) uses vocabulary and morphological context to return a valid dictionary lemma (`'studies' -> 'study'`, `'better' -> 'good'`).",
+      "simple_answer": "Stemming roughly chops word endings (fast but messy), while Lemmatization uses a real dictionary to convert words to their proper root form.",
+      "keywords": ["stemming", "lemmatization", "wordnet", "porter stemmer", "lemma", "root word"],
+      "example": "Stemming('running') -> 'run'; Stemming('universities') -> 'univers'; Lemmatize('universities') -> 'university'"
+    },
+    {
+      "id": "nlp-05",
+      "topic": "Natural Language Processing",
+      "question": "What is TF-IDF Vectorization?",
+      "alternate_questions": [
+        "Explain Term Frequency Inverse Document Frequency",
+        "How does TfidfVectorizer in Scikit-learn work?",
+        "Why is TF-IDF better than Bag of Words?"
+      ],
+      "answer": "**TF-IDF (Term Frequency–Inverse Document Frequency)** converts text into numerical vectors by multiplying **TF** (how often a term appears in a document) by **IDF** (`log(N / df)`, how rare the term is across all documents). Common words appearing everywhere get low weight, while distinctive topic terms (like 'lemmatization' or 'backpropagation') get high weight.",
+      "simple_answer": "TF-IDF scores words by importance: words frequent in one answer but rare across all other answers get the highest weight.",
+      "keywords": ["tf-idf", "tfidf", "vectorizer", "term frequency", "inverse document frequency", "sklearn"],
+      "example": "TfidfVectorizer(ngram_range=(1, 2)).fit_transform(faq_texts)"
+    },
+    {
+      "id": "nlp-06",
+      "topic": "Natural Language Processing",
+      "question": "What is Cosine Similarity in NLP?",
+      "alternate_questions": [
+        "Explain cosine similarity formula",
+        "How does cosine similarity match questions?",
+        "Why use cosine similarity instead of Euclidean distance for text?"
+      ],
+      "answer": "**Cosine Similarity** measures the cosine of the angle between two non-zero TF-IDF vectors: `(A · B) / (||A|| ||B||)`, ranging from `0` (orthogonal/unrelated) to `1` (identical direction). Because it depends on angle rather than document length, a short 4-word user query can accurately match a detailed 40-word FAQ entry.",
+      "simple_answer": "Cosine similarity compares the direction of two word-score vectors from 0 to 1, measuring topic similarity regardless of sentence length.",
+      "keywords": ["cosine similarity", "dot product", "vector angle", "text matching", "similarity score"],
+      "example": "cosine_similarity(query_vector, kb_matrix) returns confidence scores for every FAQ."
+    },
+    {
+      "id": "nlp-07",
+      "topic": "Natural Language Processing",
+      "question": "What is Bag of Words (BoW) and n-grams?",
+      "alternate_questions": [
+        "Explain Bag of Words model",
+        "What are unigrams, bigrams, and trigrams?",
+        "CountVectorizer in NLP"
+      ],
+      "answer": "**Bag of Words (BoW)** represents text as a vector of word counts, ignoring grammar and word order. Adding **n-grams** (sequences of `n` consecutive words, such as bigrams `'machine learning'` or `'neural network'`) restores local word-order context and dramatically improves TF-IDF matching accuracy.",
+      "simple_answer": "Bag of Words counts how many times each word appears; n-grams pair neighboring words like 'deep learning' so important two-word phrases stay together.",
+      "keywords": ["bag of words", "bow", "n-grams", "bigrams", "countvectorizer"],
+      "example": "Bigrams of 'natural language processing': ['natural language', 'language processing']"
+    },
+    {
+      "id": "nlp-08",
+      "topic": "Natural Language Processing",
+      "question": "What are Word Embeddings (Word2Vec, GloVe)?",
+      "alternate_questions": [
+        "TF-IDF vs Word Embeddings",
+        "Explain dense vector representations in NLP",
+        "How does Word2Vec capture semantic meaning?"
+      ],
+      "answer": "Unlike sparse Bag-of-Words/TF-IDF vectors, **Word Embeddings** (Word2Vec, GloVe, FastText) map words into low-dimensional dense vectors (e.g., 100–300 dims) learned from context windows so semantically similar words sit close together in vector space—even supporting vector arithmetic like `king - man + woman ≈ queen`.",
+      "simple_answer": "Word embeddings place words onto a semantic map where synonyms like 'ML' and 'learning' sit close together instead of being completely separate columns.",
+      "keywords": ["word embeddings", "word2vec", "glove", "dense vectors", "semantic similarity"],
+      "example": "cosine_similarity(vec('python'), vec('programming')) is high in Word2Vec."
+    },
+    {
+      "id": "nlp-09",
+      "topic": "Natural Language Processing",
+      "question": "What is Sentiment Analysis?",
+      "alternate_questions": [
+        "How does sentiment analysis classify text?",
+        "Explain VADER sentiment analysis",
+        "Polarity detection in NLP"
+      ],
+      "answer": "Sentiment Analysis determines the emotional tone of text—typically **Positive**, **Negative**, or **Neutral**—using either lexicon/rule-based analyzers (like NLTK VADER, which accounts for intensifiers and punctuation) or supervised ML/Transformer classifiers. Chatbots use sentiment analysis to detect user frustration and respond empathetically.",
+      "simple_answer": "Sentiment analysis detects whether a message sounds happy/positive, frustrated/negative, or neutral so the assistant can adjust its tone politely.",
+      "keywords": ["sentiment analysis", "vader", "polarity", "positive", "negative", "neutral", "emotion"],
+      "example": "'I am really confused about gradients :(' -> Negative sentiment -> Empathetic guided explanation."
+    },
+    {
+      "id": "nlp-10",
+      "topic": "Natural Language Processing",
+      "question": "What is Intent Recognition in chatbots?",
+      "alternate_questions": [
+        "How does intent classification work?",
+        "Difference between intent and entity in NLP",
+        "Chatbot NLU pipeline"
+      ],
+      "answer": "**Intent Recognition** classifies a user's message into an underlying goal or action—such as `greeting`, `farewell`, `ask_doubt`, `followup_clarification`, or `thanks`. Combined with **Entity Extraction** (identifying specific topics or keywords), intent classification tells the chatbot whether to reply conversationally, query the knowledge base, or use prior context.",
+      "simple_answer": "Intent recognition figures out what the user wants to do (say hello, ask a question, ask for an example, or say thanks) before choosing how to answer.",
+      "keywords": ["intent recognition", "intent classification", "nlu", "entities", "chatbot"],
+      "example": "'Explain that again with an example' -> Intent: followup_example."
+    },
+    {
+      "id": "nlp-11",
+      "topic": "Natural Language Processing",
+      "question": "What are Named Entity Recognition (NER) and POS Tagging?",
+      "alternate_questions": [
+        "Explain NER in NLP",
+        "What is Part-of-Speech tagging?",
+        "Extracting people, organizations, and dates from text"
+      ],
+      "answer": "**Part-of-Speech (POS) Tagging** labels each token with its grammatical role (noun, verb, adjective), helping disambiguate word meanings during lemmatization. **Named Entity Recognition (NER)** locates and classifies real-world entities in text such as Person (`Dharshan M`), Organization (`Data Alcott Systems`), Date, or Location.",
+      "simple_answer": "POS tagging marks nouns and verbs; NER highlights proper names like people, companies, cities, and dates inside a sentence.",
+      "keywords": ["ner", "named entity recognition", "pos tagging", "part of speech", "entities"],
+      "example": "'Dharshan works at Data Alcott Systems' -> PERSON: Dharshan, ORG: Data Alcott Systems."
+    },
+    {
+      "id": "nlp-12",
+      "topic": "Natural Language Processing",
+      "question": "What are Language Models and Seq2Seq models?",
+      "alternate_questions": [
+        "How do sequence-to-sequence models work?",
+        "Explain autoregressive language models",
+        "Encoder-decoder architecture in NLP"
+      ],
+      "answer": "A **Language Model** predicts the probability distribution of the next token given prior context. **Sequence-to-Sequence (Seq2Seq)** models pair an **Encoder** (compressing input text) with a **Decoder** (generating output text) for translation or summarization. Modern Large Language Models (LLMs) scale Transformer decoders on massive corpora.",
+      "simple_answer": "Language models predict the next best word in context, while Encoder-Decoder (Seq2Seq) models read a full sentence in one form and generate it in another (like translation).",
+      "keywords": ["language model", "seq2seq", "encoder decoder", "llm", "next token prediction"],
+      "example": "Translating an English sentence to Tamil uses an Encoder-Decoder architecture."
+    },
+    {
+      "id": "ai-01",
+      "topic": "Artificial Intelligence",
+      "question": "What is Artificial Intelligence (AI)?",
+      "alternate_questions": [
+        "Define Artificial Intelligence",
+        "What are the goals of AI?",
+        "Explain AI in simple words"
+      ],
+      "answer": "Artificial Intelligence (AI) is the broad field of computer science dedicated to creating machines capable of performing tasks that typically require human intelligence—such as perception, reasoning, learning, planning, problem-solving, and understanding natural language. Machine Learning and Deep Learning are major subfields inside AI.",
+      "simple_answer": "AI is the umbrella field of making computers behave smartly—reasoning, recognizing images, understanding speech, and solving problems.",
+      "keywords": ["artificial intelligence", "ai", "intelligent systems", "reasoning", "perception", "problem solving"],
+      "example": "Voice assistants, medical imaging diagnosis, autonomous navigation, and recommendation engines."
+    },
+    {
+      "id": "ai-02",
+      "topic": "Artificial Intelligence",
+      "question": "What is the relationship between AI, Machine Learning, and Deep Learning?",
+      "alternate_questions": [
+        "AI vs ML vs DL",
+        "Difference between Artificial Intelligence, Machine Learning, and Deep Learning",
+        "Concentric circles of AI ML DL"
+      ],
+      "answer": "Think of them as nested subsets: **AI** is the broadest concept (any intelligent behavior, including rule-based systems and search). **Machine Learning** is a subset of AI where systems learn from data. **Deep Learning** is a subset of ML that uses multi-layer neural networks to learn complex hierarchical representations automatically.",
+      "simple_answer": "AI is the big circle (smart machines), ML is inside AI (learning from data), and Deep Learning is inside ML (learning with deep neural networks).",
+      "keywords": ["ai vs ml vs dl", "subset", "comparison", "deep learning", "machine learning"],
+      "example": "A chess heuristic bot is AI (not ML); linear regression is ML (not DL); GPT/ResNet is Deep Learning."
+    },
+    {
+      "id": "ai-03",
+      "topic": "Artificial Intelligence",
+      "question": "What are Narrow AI (ANI), General AI (AGI), and Super AI (ASI)?",
+      "alternate_questions": [
+        "Types of AI based on capability",
+        "Narrow AI vs AGI",
+        "What is Artificial General Intelligence?"
+      ],
+      "answer": "**Artificial Narrow Intelligence (ANI)** excels at a single specific task (e.g., spam filtering, Go playing, code completion) and represents all deployed AI today. **Artificial General Intelligence (AGI)** is hypothetical AI matching broad human cognitive flexibility across any task. **Artificial Superintelligence (ASI)** would surpass top human capabilities across all domains.",
+      "simple_answer": "Narrow AI is great at one job (today's AI); AGI would think across any task like a human; Super AI would exceed human intelligence everywhere.",
+      "keywords": ["narrow ai", "ani", "agi", "general ai", "super ai", "asi"],
+      "example": "A doubt-clarification chatbot is Narrow AI; a human-level multi-domain scientist robot would be AGI."
+    },
+    {
+      "id": "ai-04",
+      "topic": "Artificial Intelligence",
+      "question": "What are AI Search Algorithms like BFS, DFS, and A*?",
+      "alternate_questions": [
+        "Informed vs uninformed search in AI",
+        "Explain A* search algorithm",
+        "BFS vs DFS in Artificial Intelligence"
+      ],
+      "answer": "Classical AI solves planning problems using state-space search. **BFS** explores level-by-level (guarantees shortest unweighted path, high memory). **DFS** explores deep paths first (low memory, may not find shortest). **A* Search** is an informed heuristic search combining path cost `g(n)` and estimated remaining cost `h(n)` (`f(n) = g(n) + h(n)`), finding optimal paths efficiently.",
+      "simple_answer": "BFS checks nearby steps first, DFS dives down one path first, and A* uses a smart distance estimate (heuristic) to head straight toward the goal.",
+      "keywords": ["search algorithms", "bfs", "dfs", "a star", "heuristic", "pathfinding"],
+      "example": "GPS map routing uses A* or Dijkstra variants to find the fastest road route."
+    },
+    {
+      "id": "ai-05",
+      "topic": "Artificial Intelligence",
+      "question": "What is Minimax and Alpha-Beta Pruning?",
+      "alternate_questions": [
+        "Adversarial search in game AI",
+        "How do AI game bots play chess or tic-tac-toe?",
+        "Explain Minimax algorithm"
+      ],
+      "answer": "**Minimax** is an adversarial search algorithm for two-player zero-sum games (Tic-Tac-Toe, Chess). The MAX player chooses moves maximizing the score while assuming the MIN opponent plays optimally to minimize it. **Alpha-Beta Pruning** skips branches that cannot influence the final decision, drastically speeding up search without changing the optimal move.",
+      "simple_answer": "Minimax looks ahead assuming your opponent always picks their best counter-move; Alpha-Beta pruning skips pointless branches to think faster.",
+      "keywords": ["minimax", "alpha-beta pruning", "adversarial search", "game playing", "zero sum"],
+      "example": "Unbeatable Tic-Tac-Toe AI uses Minimax over the game tree."
+    },
+    {
+      "id": "ai-06",
+      "topic": "Artificial Intelligence",
+      "question": "What is Reinforcement Learning in AI?",
+      "alternate_questions": [
+        "Explain Markov Decision Process and Q-Learning",
+        "Agent, environment, state, action, reward in RL",
+        "How does Reinforcement Learning work?"
+      ],
+      "answer": "In **Reinforcement Learning (RL)**, an **agent** interacts with an **environment** over discrete steps, observing a **state**, taking an **action**, and receiving a **reward**. Modeled as a Markov Decision Process (MDP), the agent learns a policy maximizing cumulative discounted reward using methods like **Q-Learning**, DQN, or PPO—balancing exploration vs exploitation.",
+      "simple_answer": "RL trains an AI agent like training a pet with treats: good actions earn rewards, bad ones earn penalties, and over time the agent learns the winning strategy.",
+      "keywords": ["reinforcement learning", "rl", "q-learning", "agent", "reward", "mdp", "policy"],
+      "example": "AlphaGo, robotics walking, and RLHF alignment of modern LLMs."
+    },
+    {
+      "id": "ai-07",
+      "topic": "Artificial Intelligence",
+      "question": "What are Intelligent Agents and the PEAS framework?",
+      "alternate_questions": [
+        "Types of AI agents",
+        "Explain PEAS in Artificial Intelligence",
+        "What is a rational agent?"
+      ],
+      "answer": "An **Intelligent Agent** perceives its environment through sensors and acts upon it through actuators to maximize expected performance. AI systems are designed using the **PEAS** framework: **P**erformance measure, **E**nvironment, **A**ctuators, and **S**ensors. Agent types range from simple reflex and goal-based agents to utility-based and learning agents.",
+      "simple_answer": "An AI agent senses its surroundings, decides what action maximizes its goal, and acts—described cleanly by Performance, Environment, Actuators, and Sensors (PEAS).",
+      "keywords": ["intelligent agent", "peas", "sensors", "actuators", "rational agent", "goal-based"],
+      "example": "For this chatbot: Performance = accurate helpful answers; Environment = web chat; Sensors = user input; Actuators = API response."
+    },
+    {
+      "id": "ai-08",
+      "topic": "Artificial Intelligence",
+      "question": "What is Knowledge Representation and Expert Systems?",
+      "alternate_questions": [
+        "Rule-based AI vs statistical AI",
+        "Knowledge graphs and ontologies",
+        "What is an Expert System?"
+      ],
+      "answer": "**Knowledge Representation (KR)** encodes facts, relationships, and rules (via logic, semantic networks, or knowledge graphs) so AI systems can reason explicitly. **Expert Systems** pair a curated knowledge base with an inference engine (`IF-THEN` rules) to mimic domain specialists, and remain valuable alongside ML where strict explainability is required.",
+      "simple_answer": "Knowledge representation stores structured facts and rules so an AI can logically deduce answers instead of only guessing statistically.",
+      "keywords": ["knowledge representation", "expert systems", "knowledge graph", "inference engine", "ontology"],
+      "example": "Medical triage rule engines and Google's Knowledge Graph."
+    },
+    {
+      "id": "ai-09",
+      "topic": "Artificial Intelligence",
+      "question": "What is Generative AI and how do LLMs work?",
+      "alternate_questions": [
+        "Explain Generative AI",
+        "How do Large Language Models generate text?",
+        "Discriminative vs Generative AI"
+      ],
+      "answer": "**Generative AI** creates new content—text, code, images, or audio—rather than just classifying existing inputs. **Large Language Models (LLMs)** are massive Transformer networks trained on vast text corpora to predict next tokens, followed by instruction tuning and human preference alignment (RLHF) to follow prompts helpfully.",
+      "simple_answer": "Discriminative AI labels existing data (e.g., spam or not); Generative AI creates brand-new text, images, or code from learned patterns.",
+      "keywords": ["generative ai", "llm", "large language model", "chatgpt", "prompt", "rlhf"],
+      "example": "Writing code explanations, summarizing PDFs, or generating custom diagrams from text prompts."
+    },
+    {
+      "id": "ai-10",
+      "topic": "Artificial Intelligence",
+      "question": "What are AI Hallucinations and RAG (Retrieval-Augmented Generation)?",
+      "alternate_questions": [
+        "Why do chatbots hallucinate?",
+        "How does RAG reduce hallucinations?",
+        "Retrieval Augmented Generation explained"
+      ],
+      "answer": "An AI **hallucination** occurs when a generative model produces confident-sounding but factually false statements. **Retrieval-Augmented Generation (RAG)** mitigates this by first retrieving verified passages from an external knowledge base (using TF-IDF or vector embeddings) and grounding responses in those retrieved facts—just as our assistant retrieves verified answers from `faqs.json`.",
+      "simple_answer": "Hallucination is when AI confidently makes up wrong facts; RAG fixes this by looking up verified documents first before answering.",
+      "keywords": ["hallucination", "rag", "retrieval augmented generation", "grounding", "knowledge base"],
+      "example": "Retrieving an exact policy or FAQ snippet before generating a reply prevents fabricated answers."
+    },
+    {
+      "id": "ai-11",
+      "topic": "Artificial Intelligence",
+      "question": "What are AI Ethics, Bias, and Explainable AI (XAI)?",
+      "alternate_questions": [
+        "Why can AI models be biased?",
+        "Explain fairness and transparency in AI",
+        "What is XAI (SHAP and LIME)?"
+      ],
+      "answer": "AI systems inherit **bias** from skewed training data or proxy features, leading to unfair outcomes in hiring, lending, or policing. **AI Ethics** enforces fairness, privacy, accountability, and safety. **Explainable AI (XAI)** tools like **SHAP** and **LIME** reveal which features drove a prediction so humans can audit and trust high-stakes models.",
+      "simple_answer": "If training data reflects human bias, AI copies it; Explainable AI (like SHAP) opens the black box to show why a model made a decision.",
+      "keywords": ["ai ethics", "bias", "fairness", "xai", "explainable ai", "shap", "lime", "privacy"],
+      "example": "Using SHAP values to verify a loan model isn't unfairly penalizing applicants by zip code."
+    },
+    {
+      "id": "ai-12",
+      "topic": "Artificial Intelligence",
+      "question": "What is Computer Vision?",
+      "alternate_questions": [
+        "Tasks in Computer Vision",
+        "Image classification vs object detection vs segmentation",
+        "Explain YOLO and OpenCV"
+      ],
+      "answer": "**Computer Vision (CV)** enables machines to interpret visual data from images and video. Core tasks increase in granularity: **Image Classification** (what is in the image), **Object Detection** (bounding boxes via YOLO/Faster R-CNN), **Semantic/Instance Segmentation** (pixel-level masks), and **OCR** (reading text from images).",
+      "simple_answer": "Computer Vision gives machines eyesight—identifying objects, drawing boxes around them (like YOLO), or outlining exact pixel masks.",
+      "keywords": ["computer vision", "object detection", "segmentation", "yolo", "opencv", "ocr"],
+      "example": "Self-driving cars detecting pedestrians, lanes, and traffic signs in real time."
+    },
+    {
+      "id": "int-01",
+      "topic": "Internship & Career",
+      "question": "Is this internship free?",
+      "alternate_questions": [
+        "Do I have to pay for the Data Alcott Systems internship?",
+        "Are there any fees for the AI & Data Science internship?",
+        "Cost of internship"
+      ],
+      "answer": "Yes, the Data Alcott Systems AI & Data Science internship learning track is structured so interns gain practical hands-on project experience without paying tuition for completing assigned tasks like AI-LT-006. Always refer to your official Data Alcott Systems onboarding letter for exact terms regarding stipends, optional certification, or administrative policies.",
+      "simple_answer": "Yes—completing the Data Alcott Systems AI & Data Science internship tasks is free of learning fees; check your official offer/onboarding email for specific policy details.",
+      "keywords": ["internship", "free", "fee", "cost", "data alcott systems", "paid", "stipend"],
+      "example": "Student Code DAS015035 completes Task AI-LT-006 by building and submitting the working repository."
+    },
+    {
+      "id": "int-02",
+      "topic": "Internship & Career",
+      "question": "What is Task AI-LT-006 and what are its main deliverables?",
+      "alternate_questions": [
+        "Explain internship task AI-LT-006",
+        "Requirements for AI Doubt Clarification Assistant",
+        "What should I submit for AI-LT-006?"
+      ],
+      "answer": "Task **AI-LT-006** requires building an end-to-end **AI Doubt Clarification Assistant** using Python, Flask, NLTK/spaCy, Scikit-learn (TF-IDF + Cosine Similarity), a structured JSON knowledge base across core AI/DS/Python/Internship topics, and a responsive React.js + Vite frontend—complete with conversation context, sentiment analysis, multi-language support, analytics dashboard, testing, and a thorough README.md.",
+      "simple_answer": "AI-LT-006 is your full-stack NLP chatbot project: Python Flask + TF-IDF/Cosine Similarity backend connected to a polished React UI with analytics and documentation.",
+      "keywords": ["ai-lt-006", "task", "deliverables", "requirements", "project", "submission"],
+      "example": "Submit a clean GitHub repo with backend/, frontend/, working API tests, and screenshots in README.md."
+    },
+    {
+      "id": "int-03",
+      "topic": "Internship & Career",
+      "question": "How do I submit my internship tasks and GitHub repository?",
+      "alternate_questions": [
+        "How to submit project on GitHub?",
+        "Submission process for Data Alcott Systems",
+        "What should my GitHub repo include?"
+      ],
+      "answer": "Push your complete codebase (excluding `node_modules/`, `venv/`, and `__pycache__/` via `.gitignore`) to a clean public GitHub repository, include setup commands and screenshots in `README.md`, and submit the repository URL (plus demo video/screenshots if requested) through your official Data Alcott Systems submission portal before the deadline.",
+      "simple_answer": "Commit clean code with `.gitignore` and a strong `README.md` to GitHub, verify it clones and runs cleanly, then submit the repo link via the internship portal.",
+      "keywords": ["submit", "github", "repository", "portal", "gitignore", "readme"],
+      "example": "git init && git add . && git commit -m 'Complete AI-LT-006 AI Doubt Clarification Assistant'"
+    },
+    {
+      "id": "int-04",
+      "topic": "Internship & Career",
+      "question": "How are internship projects evaluated?",
+      "alternate_questions": [
+        "Evaluation criteria for AI internship",
+        "How to get top marks in AI-LT-006?",
+        "What do mentors look for in code review?"
+      ],
+      "answer": "Mentors evaluate: (1) **Functional correctness** (real NLP backend rather than hardcoded replies), (2) **Code modularity & cleanliness** (separated NLP, chatbot, KB, and analytics modules), (3) **Accuracy of matching & fallback handling**, (4) **UI/UX polish & responsiveness**, (5) **Testing & error handling**, and (6) **Documentation quality** in `README.md`.",
+      "simple_answer": "Reviewers check that your NLP actually works end-to-end, your code is cleanly modularized, edge cases/unknown questions are handled properly, and your UI and README look professional.",
+      "keywords": ["evaluation", "grading", "criteria", "code review", "mentor", "rubric"],
+      "example": "Testing 'What is quantum computing?' verifies that unknown questions trigger a polite fallback instead of a wrong random answer."
+    },
+    {
+      "id": "int-05",
+      "topic": "Internship & Career",
+      "question": "Will I receive an internship completion certificate?",
+      "alternate_questions": [
+        "How do I get my internship certificate?",
+        "Requirements for Data Alcott Systems certificate",
+        "Certificate verification"
+      ],
+      "answer": "Yes, interns who successfully complete and submit all assigned tasks within the required evaluation criteria and timeline receive an official Data Alcott Systems Internship Completion Certificate referencing their student code (such as `DAS015035`). Check your official program guidelines for exact task count and verification steps.",
+      "simple_answer": "Yes—completing and passing all assigned internship tasks on time qualifies you for the Data Alcott Systems completion certificate.",
+      "keywords": ["certificate", "completion", "verification", "das015035", "eligibility"],
+      "example": "Ensure every task ID (e.g., AI-LT-006) is properly documented and submitted before the cohort wrap-up."
+    },
+    {
+      "id": "int-06",
+      "topic": "Internship & Career",
+      "question": "What tools and tech stack should I learn for an AI & Data Science internship?",
+      "alternate_questions": [
+        "Essential skills for AI intern",
+        "Best libraries for Data Science beginners",
+        "Tech stack for ML engineering"
+      ],
+      "answer": "Core essentials include **Python**, **NumPy/Pandas**, **Matplotlib/Seaborn**, **Scikit-learn**, **NLTK/spaCy**, **PyTorch or TensorFlow** for deep learning, **SQL**, **Git/GitHub**, and a web API framework like **Flask or FastAPI** paired with a modern frontend like **React** to ship real end-to-end AI products.",
+      "simple_answer": "Master Python, Pandas, Scikit-learn, NLTK, Git/GitHub, and an API framework like Flask or FastAPI—plus basic React to showcase your models interactively.",
+      "keywords": ["tech stack", "tools", "skills", "libraries", "career", "ai intern"],
+      "example": "This project combines Flask + NLTK + Scikit-learn + React + Vite."
+    },
+    {
+      "id": "int-07",
+      "topic": "Internship & Career",
+      "question": "What is the duration and schedule of the internship?",
+      "alternate_questions": [
+        "How long is the Data Alcott Systems internship?",
+        "Is the internship flexible or remote?",
+        "Working hours and task timeline"
+      ],
+      "answer": "Most virtual project-based AI & Data Science tracks run over 4 to 12 weeks with flexible self-paced task milestones and periodic submission deadlines. Refer to your Data Alcott Systems offer letter or cohort calendar for your exact start date, milestone dates, and mentor check-in schedule.",
+      "simple_answer": "It's typically a flexible, milestone-driven 4–12 week track; check your official offer letter and cohort schedule for your exact deadlines.",
+      "keywords": ["duration", "schedule", "timeline", "remote", "flexible", "weeks"],
+      "example": "Plan weekly milestones: Day 1-2 Backend & NLP, Day 3 Frontend UI, Day 4 Testing & README."
+    },
+    {
+      "id": "int-08",
+      "topic": "Internship & Career",
+      "question": "How can I get help when I am stuck on an internship doubt?",
+      "alternate_questions": [
+        "Mentor support for doubts",
+        "How to ask good technical questions?",
+        "Debugging tips for interns"
+      ],
+      "answer": "First ask this **AI Doubt Clarification Assistant** for concept explanations and examples. When debugging code, check server terminal tracebacks, browser DevTools Network/Console tabs, and write minimal reproducible tests. When reaching out to mentors or cohort channels, share your Task ID, exact error log, what you expected, and what you already tried.",
+      "simple_answer": "Use this assistant for concepts, inspect Flask logs and browser DevTools for bugs, and share exact error messages + what you tried when asking mentors.",
+      "keywords": ["mentor", "mentor support", "debugging", "support", "troubleshooting"],
+      "example": "Include: Task AI-LT-006, endpoint `/api/chat`, exact HTTP 500 traceback, and sample input JSON."
+    },
+    {
+      "id": "int-09",
+      "topic": "Internship & Career",
+      "question": "What is the difference between a Data Scientist and a Machine Learning Engineer?",
+      "alternate_questions": [
+        "Data Scientist vs ML Engineer vs AI Engineer",
+        "Career paths in AI and Data Science",
+        "Which role focuses on deployment?"
+      ],
+      "answer": "**Data Scientists** focus heavily on EDA, statistical inference, experimentation, modeling insights, and communicating business impact. **Machine Learning / AI Engineers** focus on software engineering, scalable pipelines, APIs, latency, monitoring, and deploying ML/NLP models reliably into production systems.",
+      "simple_answer": "Data Scientists uncover insights and build predictive models from data; ML/AI Engineers turn those models into fast, reliable, production software.",
+      "keywords": ["data scientist", "ml engineer", "ai engineer", "career path", "roles"],
+      "example": "Building the TF-IDF experiment is Data Science; wrapping it into a resilient Flask + React app is AI/ML Engineering."
+    },
+    {
+      "id": "int-10",
+      "topic": "Internship & Career",
+      "question": "How should I showcase AI internship projects on my resume and LinkedIn?",
+      "alternate_questions": [
+        "Resume tips for AI and Data Science interns",
+        "How to describe AI-LT-006 on my resume?",
+        "Portfolio tips for freshers"
+      ],
+      "answer": "Use action + architecture + measurable impact bullets rather than vague descriptions. Highlight specific NLP/ML techniques (TF-IDF, cosine similarity, NLTK preprocessing, intent recognition), full-stack integration (Flask REST API + React Vite), analytics tracking, and link directly to your live demo or well-documented GitHub repo.",
+      "simple_answer": "Highlight what you built, the exact NLP/ML stack used, and measurable outcomes (e.g., 84-FAQ KB, multi-language support, confidence scoring) with a GitHub link.",
+      "keywords": ["resume", "linkedin", "portfolio", "career", "showcase", "interview"],
+      "example": "Built an end-to-end AI Doubt Clarification Assistant (Flask, NLTK, Scikit-learn TF-IDF, React) with multi-turn context, sentiment analysis, and live analytics."
+    },
+    {
+      "id": "int-11",
+      "topic": "Internship & Career",
+      "question": "How do I prepare for AI and Data Science technical interviews?",
+      "alternate_questions": [
+        "Common ML interview questions",
+        "Data Science interview preparation tips",
+        "What do interviewers ask about projects?"
+      ],
+      "answer": "Prepare across four pillars: (1) **Python & SQL coding** (data structures, Pandas manipulation), (2) **ML/NLP fundamentals** (bias-variance, metrics, TF-IDF vs embeddings, overfitting), (3) **Deep project deep-dives** (why you chose cosine similarity, how you handled unknown questions and thresholds), and (4) **Scenario problem-solving**.",
+      "simple_answer": "Practice Python/Pandas coding, revise core ML/NLP trade-offs, and be ready to explain every design choice inside your internship projects.",
+      "keywords": ["interview", "preparation", "questions", "coding", "ml fundamentals"],
+      "example": "Be ready to explain why TF-IDF + Cosine Similarity works well for fast, explainable FAQ retrieval without GPU overhead."
+    },
+    {
+      "id": "int-12",
+      "topic": "Internship & Career",
+      "question": "What are best practices for clean code and documentation in AI projects?",
+      "alternate_questions": [
+        "How to structure a Python Flask ML project?",
+        "Why write modular code and tests?",
+        "Best practices for README.md"
+      ],
+      "answer": "Separate concerns into focused modules (preprocessing, vectorization, matching, API routes, logging), avoid hardcoding magic secrets or duplicate logic, validate inputs and handle errors explicitly, write automated unit/API tests with `pytest`, and document setup, architecture, endpoints, and sample queries clearly in `README.md`.",
+      "simple_answer": "Keep each module focused on one job, validate bad inputs safely, write automated tests, and write a README anyone can follow in 2 minutes.",
+      "keywords": ["clean code", "documentation", "modular", "testing", "pytest", "architecture"],
+      "example": "Organizing nlp/, chatbot/, knowledge_base/, and analytics/ into dedicated Python packages."
+    }
+  ]
+}
